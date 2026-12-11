@@ -111,6 +111,7 @@ For this challenge, I think we can just spam `%p` to get what we need! As the 6t
 <img width="1201" height="172" alt="image" src="https://github.com/user-attachments/assets/39858e64-b884-43c8-8ead-cf2d269dd289" />
 
 **THAT WORKED (after translating using cyberchef)**
+
 Payload: %p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p
 
 Onto the next challenge!
