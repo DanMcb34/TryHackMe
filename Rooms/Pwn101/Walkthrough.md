@@ -15,16 +15,22 @@ Studying for CEH and I just recently learnt exactly how memory corruption works 
 
 ### Enumeration
 After downloading and loading the library into GDB, I started a basic run
+
 <img width="747" height="207" alt="image" src="https://github.com/user-attachments/assets/3ae5a1bf-1957-4cf9-9bac-c94c928c7594" />
+
 *Our input is being printed...*
 
 **Functions list**
 I reloaded the binary to get the basic starting functions and did `info functions`
+
 <img width="641" height="337" alt="image" src="https://github.com/user-attachments/assets/559c8464-0130-442c-b013-f40ed70afe51" />
+
 *`main` seems to be the only interesting one so the vulnerability MUST be in there*
 
 **Main**
-`0x000000000000123e <+0>: push   %rbp
+
+```
+   0x000000000000123e <+0>: push   %rbp
    0x000000000000123f <+1>: mov    %rsp,%rbp
    0x0000000000001242 <+4>: sub    $0x60,%rsp
    0x0000000000001246 <+8>: mov    %fs:0x28,%rax
@@ -69,7 +75,8 @@ I reloaded the binary to get the basic starting functions and did `info function
    0x000000000000130e <+208>: je     0x1315 <main+215>
    0x0000000000001310 <+210>: call   0x1040 <__stack_chk_fail@plt>
    0x0000000000001315 <+215>: leave
-   0x0000000000001316 <+216>: ret`
+   0x0000000000001316 <+216>: ret
+```
 
 
 ## Challenge 7
