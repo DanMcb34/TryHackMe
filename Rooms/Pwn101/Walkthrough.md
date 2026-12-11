@@ -98,7 +98,7 @@ So the vulnerability has to be before the stack canary check and after the input
    0x00000000000012fb <+189>: call   0x1050 <printf@plt>   <-- Prints the users output
 ```
 
-Doing some research on print `printf(userinput)` is most likely what they used as `RDI` and `RSI` are the first 2 arguments. And only RDI is set before hand. But the thing is that should be something called a format string? `RSI` should hold the string. So `printf` becomes a function we can input into.
+Doing some research on how they printed, they likely used the exact line: `printf(userinput)`. Normally `printf(userinput)` takes loads of arguments, but normally `RDI` and `RSI` are the first 2 arguments. And only RDI is set before hand. But the thing is that should be something called a format string? `RSI` should hold the string. So `printf` becomes a function we can input into.
 
 <img width="645" height="235" alt="image" src="https://github.com/user-attachments/assets/a09bc4ff-de7b-446b-965f-8bbbd36e367b" />
 
