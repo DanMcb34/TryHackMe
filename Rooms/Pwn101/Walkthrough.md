@@ -1,17 +1,17 @@
 # Pwn101 Walkthrough
 Studying for CEH and I just recently learnt exactly how memory corruption works so I decided to complete this room, I did my best to not research anything and try to understand it purely from a memory perspective
 
-## Challenge 1
+## Challenge 1 - pwn 101
 
-## Challenge 2
+## Challenge 2 - pwn 102
 
-## Challenge 3
+## Challenge 3 - pwn 103
 
-## Challenge 4
+## Challenge 4 - pwn 104
 
-## Challenge 5
+## Challenge 5 - pwn 105
 
-## Challenge 6
+## Challenge 6 - pwn 106
 
 ### Enumeration
 After downloading and loading the library into GDB, I started a basic run
@@ -116,6 +116,6 @@ For this challenge, I think we can just spam `%p` to get what we need! As the 6t
 
 Onto the next challenge!
 
-## Challenge 7
+## Challenge 7 - pwn 107
 
-## Challenge 8
+## Challenge 8 - pwn 108
