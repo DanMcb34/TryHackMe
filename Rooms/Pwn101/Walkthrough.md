@@ -112,7 +112,7 @@ For this challenge, I think we can just spam `%p` to get what we need! As the 6t
 
 **THAT WORKED (after translating using cyberchef)**
 
-Payload: %p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p
+**Payload:** %p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p.%p
 
 Onto the next challenge!
 
