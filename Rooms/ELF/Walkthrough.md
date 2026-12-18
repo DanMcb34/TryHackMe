@@ -7,9 +7,11 @@ With the knowledge I have now, I should be able to understand malware a lot more
 It tells me to run the binary. Lets use chmod and execute it!
 
 `chmod +x`
+
 *This will add the `x` permission (execute) to everyone for that file.*
 
 `./crackme1`
+
 *How you run binaries in Linux*
 
 <img width="529" height="64" alt="image" src="https://github.com/user-attachments/assets/c5b3c4fb-1ff1-4b03-a737-507712115731" />
@@ -22,6 +24,7 @@ It tells me to run the binary. Lets use chmod and execute it!
 If you ask me this SCREAMS the `strings` command!
 
 `strings crackme2`
+
 *This will print a list of all words in the file*
 
 <img width="918" height="518" alt="image" src="https://github.com/user-attachments/assets/d44ed9ee-6486-438e-8422-0287767020e9" />
@@ -41,7 +44,7 @@ Time to learn the basics! I'm going to try using `strings` first, then running i
 
 <img width="746" height="663" alt="image" src="https://github.com/user-attachments/assets/fba1b7bd-e031-4973-aaea-8715d4265453" />
 
-*That gave me a potential password that's been encoded with I think base 64 (the '==' at the end is giving it away).
+*That gave me a potential password that's been encoded with I think base 64 (the '==' at the end is giving it away).*
 
 Converting that string from base64 gave me the flag! 
 
@@ -57,6 +60,7 @@ Ok, seems like another `strings` time.
 The function strcmp is also being used to compare our input with the expected password. We can use a command called `ltrace` (Library Trace). This will intercept and print every call a program makes to a shared library.
 
 `ltrace ./crackme4 dummypassword`
+
 *Don't forget to chmod the file first!*
 
 <img width="1244" height="175" alt="image" src="https://github.com/user-attachments/assets/a3814fdd-1491-4581-ae75-c1e2941ee4b7" />
@@ -95,7 +99,6 @@ So that uses this function
 <img width="476" height="333" alt="image" src="https://github.com/user-attachments/assets/2827c07f-4529-427c-bc82-ff1ea9fa33e1" />
 
 Which uses this function
-
 
 <img width="474" height="658" alt="image" src="https://github.com/user-attachments/assets/38bd92e1-ad62-4476-b736-5172c917e99f" />
 
