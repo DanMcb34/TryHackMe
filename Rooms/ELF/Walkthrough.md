@@ -100,8 +100,56 @@ So that uses this function
 
 Which uses this function
 
-<img width="474" height="658" alt="image" src="https://github.com/user-attachments/assets/38bd92e1-ad62-4476-b736-5172c917e99f" />
+<img width="474" height="658" alt="image" src="https://github.com/user-attachments/assets/a2bd2542-eb0b-470d-a0ca-8cc97b923518" />
 
+WAIT THATS THE ANSWER. It just indexes through the entire input. Threw me off with the `= '0\'`
+
+## Challenge 7 - Crackme7
+*Analyze the binary to get the flag*
+
+Ok lets try strings again! I want to avoid running it, as yes I'm in a safe environment but getting as much information before interaction is the safest bet.
+
+
+<img width="974" height="792" alt="image" src="https://github.com/user-attachments/assets/09fdc964-2063-4aae-a457-bdb07c9bdf3d" />
+
+*Flag not here, seems like we do have some sort of menu system that can either say your name or add 2 numbers together. I'm getting buffer overflow vibes but I don't think that's part of the scope. Lets try ghidra first
+
+<img width="403" height="351" alt="image" src="https://github.com/user-attachments/assets/bb3c9379-0936-4157-ad27-682ba326018a" />
+
+*Ok this is the condition we need to get to the get the flag.*
+
+I think I have to input what Local_14 is equal to when we are trying to add numbers?
+
+
+<img width="621" height="337" alt="image" src="https://github.com/user-attachments/assets/a3e81df8-968f-44b6-9ca7-c6b8a24d05a3" />
+
+Again, I can't shake this feeling that I'm supposed to overflow. Because I can't directly edit local 14. If I get to Local 18 I can overflow upwards and edit the entire thing. So I'm doing that instead.
+
+<img width="970" height="491" alt="image" src="https://github.com/user-attachments/assets/2321ddf1-6c21-447b-ad9f-7d97723d2259" />
+
+*Nope not an overflow. It maxes out at uint32.*
+
+<img width="527" height="78" alt="image" src="https://github.com/user-attachments/assets/5ecb6db0-037c-4d58-be5b-e0edf662b1d0" />
+
+I really have to stop overthinking this. I think I got a bit confused by the which is the variable. But Local 14 is holding the location in the stack where our input is being stored so oops.
+
+## Challenge 7 - Crackme8
+*Analyze the binary and obtain the flag*
+
+<img width="1005" height="564" alt="image" src="https://github.com/user-attachments/assets/86a044d7-1c98-4858-8028-6b088ef687f4" />
+*Not much in strings!*
+
+<img width="365" height="138" alt="image" src="https://github.com/user-attachments/assets/0d3458bf-70d5-42fa-806e-cb8851bb6857" />
+*Thats in main()*
+
+So `atoi` converts ASCII to INT. We need our input to equal `-0x35010ff3`
+`-889262067` converts to that so slap it in and that should be us done!
+
+<img width="729" height="82" alt="image" src="https://github.com/user-attachments/assets/287e2e3d-ee05-438f-9f4c-cd472ead6e23" />
+*Nice!*
+
+## Conclusion
+A nice introduction to reverse engineering! I liked going through the basics tools again as it ensured I hadn't missed any of the basics. Studying alone means I tend to miss some of the basics stuff. Ghidra is nice and easy to setup but reading it can be a bit confusing. Sometimes I preferred just reading the assembly code as the translate C code seemed to have misleading conditions. For instance the conditional operator `==` translated to `!=` which threw me off a bit! Otherwise, that room was quite easy!
 
 
 
