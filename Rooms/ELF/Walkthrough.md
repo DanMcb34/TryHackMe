@@ -89,7 +89,7 @@ Lets start with strings!
 
 <img width="623" height="327" alt="image" src="https://github.com/user-attachments/assets/97c457cd-8a5d-4da1-beea-85d2335e0279" />
 
-*Read the source? Hmmm not sure ltrace will do that. Maybe Ghidra?
+*Read the source? Hmmm not sure ltrace will do that. Maybe Ghidra?*
 
 Ok opening Ghidra, starting a new project, importing crackme6, analysing, and opening main showed me the decompiled C code:
 <img width="462" height="333" alt="image" src="https://github.com/user-attachments/assets/54ab52af-715f-4702-9b4a-0d6ce3dc43bc" />
@@ -112,7 +112,7 @@ Ok lets try strings again! I want to avoid running it, as yes I'm in a safe envi
 
 <img width="974" height="792" alt="image" src="https://github.com/user-attachments/assets/09fdc964-2063-4aae-a457-bdb07c9bdf3d" />
 
-*Flag not here, seems like we do have some sort of menu system that can either say your name or add 2 numbers together. I'm getting buffer overflow vibes but I don't think that's part of the scope. Lets try ghidra first
+*Flag not here, seems like we do have some sort of menu system that can either say your name or add 2 numbers together. I'm getting buffer overflow vibes but I don't think that's part of the scope. Lets try ghidra first*
 
 <img width="403" height="351" alt="image" src="https://github.com/user-attachments/assets/bb3c9379-0936-4157-ad27-682ba326018a" />
 
@@ -133,7 +133,7 @@ Again, I can't shake this feeling that I'm supposed to overflow. Because I can't
 
 I really have to stop overthinking this. I think I got a bit confused by the which is the variable. But Local 14 is holding the location in the stack where our input is being stored so oops.
 
-## Challenge 7 - Crackme8
+## Challenge 8 - Crackme8
 *Analyze the binary and obtain the flag*
 
 <img width="1005" height="564" alt="image" src="https://github.com/user-attachments/assets/86a044d7-1c98-4858-8028-6b088ef687f4" />
