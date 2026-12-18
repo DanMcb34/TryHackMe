@@ -1,4 +1,4 @@
-<img width="816" height="411" alt="image" src="https://github.com/user-attachments/assets/0cda39cf-0051-47c1-9c20-9bf1dda6c511" /># Reversing Elf
+# Reversing Elf
 With the knowledge I have now, I should be able to understand malware a lot more. So lets try out some reverse engineering
 
 ## Challenge 1 - Crackme1
