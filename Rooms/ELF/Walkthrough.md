@@ -145,6 +145,7 @@ I really have to stop overthinking this. I think I got a bit confused by the whi
 *Thats in main()*
 
 So `atoi` converts ASCII to INT. We need our input to equal `-0x35010ff3`
+
 `-889262067` converts to that so slap it in and that should be us done!
 
 <img width="729" height="82" alt="image" src="https://github.com/user-attachments/assets/287e2e3d-ee05-438f-9f4c-cd472ead6e23" />
