@@ -137,15 +137,18 @@ I really have to stop overthinking this. I think I got a bit confused by the whi
 *Analyze the binary and obtain the flag*
 
 <img width="1005" height="564" alt="image" src="https://github.com/user-attachments/assets/86a044d7-1c98-4858-8028-6b088ef687f4" />
+
 *Not much in strings!*
 
 <img width="365" height="138" alt="image" src="https://github.com/user-attachments/assets/0d3458bf-70d5-42fa-806e-cb8851bb6857" />
+
 *Thats in main()*
 
 So `atoi` converts ASCII to INT. We need our input to equal `-0x35010ff3`
 `-889262067` converts to that so slap it in and that should be us done!
 
 <img width="729" height="82" alt="image" src="https://github.com/user-attachments/assets/287e2e3d-ee05-438f-9f4c-cd472ead6e23" />
+
 *Nice!*
 
 ## Conclusion
