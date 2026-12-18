@@ -153,7 +153,7 @@ So `atoi` converts ASCII to INT. We need our input to equal `-0x35010ff3`
 *Nice!*
 
 ## Conclusion
-A nice introduction to reverse engineering! I liked going through the basics tools again as it ensured I hadn't missed any of the basics. Studying alone means I tend to miss some of the basics stuff. Ghidra is nice and easy to setup but reading it can be a bit confusing. Sometimes I preferred just reading the assembly code as the translate C code seemed to have misleading conditions. For instance the conditional operator `==` translated to `!=` which threw me off a bit! Otherwise, that room was quite easy!
+A nice introduction to reverse engineering! I liked going through the basics tools again as it ensured I hadn't missed any of the basics. Studying alone means I tend to miss some of the basics stuff. Ghidra is nice and easy to setup but reading it can be a bit confusing. Sometimes, I preferred just reading the assembly code as the translated C code seemed to have misleading conditions. For instance the conditional operator `==` translated to `!=` which threw me off a bit! Otherwise, that room was quite easy!
 
 
 
