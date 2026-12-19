@@ -24,6 +24,8 @@ List of all certificates handed out by TryHackMe
 | Room | Category | Difficulty | Skills | Write-Up | 
 | :--- | :---: | :---: | :---: | ---: |
 | pwn101 | Binary Exploitation | Reverse engineering binaries, assembly language | Medium | [View](./Rooms/Pwn101) |
+| ELF | Reverse Engineering | Reverse engineering binaries, Ghidra | Low | [View](./Rooms/ELF) |
+| Upcoming | - | - | - | - |
 | Upcoming | - | - | - | - |
 
 
