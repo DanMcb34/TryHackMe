@@ -25,7 +25,7 @@ List of all certificates handed out by TryHackMe
 | :--- | :---: | :---: | :---: | ---: |
 | pwn101 | Binary Exploitation | Reverse engineering binaries, assembly language | Medium | [View](./Rooms/Pwn101) |
 | ELF | Reverse Engineering | Reverse engineering binaries, Ghidra | Low | [View](./Rooms/ELF) |
-| Basic Malware RE | Reverse Engineering | Reverse engineering binaries, assembly code, Ghidra | Medium | [View](./Rooms/Basic Malware Re) |
+| Basic Malware RE | Reverse Engineering | Reverse engineering, assembly, Ghidra | Medium | [View](./Rooms/Basic_Malware_RE) |
 | Upcoming | - | - | - | - |
 
 
