@@ -27,6 +27,7 @@ List of all certificates handed out by TryHackMe
 | ELF | Reverse Engineering | Reverse engineering binaries, Ghidra | Low | [View](./Rooms/ELF) |
 | Basic Malware RE | Reverse Engineering | Reverse engineering, assembly, Ghidra | Medium | [View](./Rooms/Basic_Malware_RE) |
 | Windows Reversing Intro | Reverse Engineering | Reverse Engineering, assembly, IDA | Medium | [View](./Rooms/Windows_Reversing_Intro) |
+| RELoaded | Reverse Engineering | Reverse Engineering, assembly, Ghidra | Hard | [View](./Rooms/RELoaded) |
 | Upcoming | - | - | - | - |
 
 
