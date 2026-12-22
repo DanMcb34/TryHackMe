@@ -78,7 +78,7 @@ The for loop takes the and creates our master password by putting it through a f
 Ok I think thats it! It iterates through that array, so I translated it and it was the flag!
 
 ## Level 4
-**They are back!!! and using some sort of encryption algorithm to communicate. Although we intercepted their messages we cant decode them, Agent 35711 has successfully stolen their test encryption code. Now it's on you to build a decryptor for test messages and save this world.*
+*They are back!!! and using some sort of encryption algorithm to communicate. Although we intercepted their messages we cant decode them, Agent 35711 has successfully stolen their test encryption code. Now it's on you to build a decryptor for test messages and save this world.*
 
 BUILD A DECRYPTOR DAMN. Ok so I'm guessing I've been given the ciphertext and the encryption algorithm. I'll trace what it does then try and do the opposite.
 
